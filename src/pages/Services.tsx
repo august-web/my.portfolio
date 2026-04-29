@@ -95,7 +95,7 @@ export default function Services() {
         >
           <h2 className="text-2xl font-bold mb-4">Let's Work Together</h2>
           <p className="text-text-secondary mb-6 max-w-lg mx-auto">
-            Have a project in mind or need help with something? I'd love to hear about it.
+            Have a project in mind or need help with something? Let's talk.
           </p>
           <a
             href="/contact"

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { FaGithub, FaLinkedin, FaEnvelope, FaHeart } from 'react-icons/fa'
+import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa'
 
 const footerLinks = [
   { path: '/', label: 'Home' },
@@ -74,8 +74,8 @@ export default function Footer() {
           <p className="text-text-secondary text-sm">
             © {currentYear} Augustine Okechukwu Chima. All rights reserved.
           </p>
-          <p className="text-text-secondary text-sm flex items-center gap-1">
-            Built with <FaHeart className="text-red-500" /> using React
+          <p className="text-text-secondary text-sm">
+            © {currentYear} Augustine Okechukwu Chima. All rights reserved.
           </p>
         </div>
       </div>

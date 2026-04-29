@@ -174,7 +174,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-3xl font-bold mb-8">Let's Build Something Impactful</h2>
           <p className="text-text-secondary mb-8 max-w-xl mx-auto">
-            Have a project, idea, or opportunity? I'd love to connect and create something amazing together.
+            Have a project, idea, or opportunity? Let's connect and create something amazing together.
           </p>
           <Link to="/contact">
             <motion.button
