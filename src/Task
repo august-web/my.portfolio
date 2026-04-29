@@ -1,0 +1,328 @@
+Build a world-class, modern, and highly professional personal portfolio website using React, TypeScript, and optionally Vue components where necessary.
+
+This portfolio must feel like a polished, production-level personal brand platform — not a student project.
+
+---
+
+FIRST (MANDATORY SETUP):
+
+* Create the project folder structure
+* Initialize using Vite (React + TypeScript)
+* Install and configure all dependencies before writing code
+
+TECH STACK:
+
+* React (TypeScript)
+* Vite
+* Tailwind CSS (custom design system)
+* Framer Motion (animations)
+* React Router (routing)
+* EmailJS or Formspree (contact form)
+* Optional: Node.js + Express backend
+* GitHub API integration
+
+---
+
+PERSONAL BRAND IDENTITY:
+
+Full Name:
+Augustine Okechukwu Chima
+
+Profile:
+
+* Full Stack Developer (Frontend-focused)
+* EdTech Innovator
+* Robotics Tutor
+* Former President of Robotics & Cybersecurity Club
+* Graduate of Accra Academy
+* Builder of real-world tech solutions
+* Educator passionate about teaching kids and teens technology
+* Active participant in tech programs, workshops, and competitions
+
+Core Message:
+“I build impactful tech solutions, teach the next generation, and lead innovation.”
+
+Tone:
+
+* Confident
+* Intelligent
+* Purpose-driven
+* Professional but modern
+
+---
+
+DESIGN SYSTEM:
+
+STYLE:
+
+* Futuristic, clean, premium
+* Dark mode default with toggle
+* Glassmorphism + soft shadows
+* Smooth, purposeful animations
+
+COLORS:
+
+* Deep blue / near-black base
+* White / soft gray text
+* Neon blue or subtle purple accents
+
+TYPOGRAPHY:
+
+* Headings: Bold and large
+* Body: Clean (Inter or Poppins)
+
+---
+
+SITE STRUCTURE:
+
+1. HOME PAGE
+
+Hero Section:
+
+* Name: Augustine Okechukwu Chima (large and bold)
+* Tagline:
+  “Full Stack Developer | EdTech Innovator | Robotics Tutor”
+* Animated typing effect
+* CTA buttons:
+
+  * View My Work
+  * Explore My Journey
+  * Contact Me
+
+Intro Section:
+A short paragraph introducing Augustine as a developer, educator, and leader focused on building impactful solutions and empowering others through technology.
+
+Highlights Section:
+
+* Projects built
+* Students taught
+* Leadership experience
+
+Social Links:
+
+* GitHub
+* LinkedIn
+* Email
+
+---
+
+2. ABOUT PAGE
+
+Professional Summary:
+Augustine Okechukwu Chima is a Full Stack Developer and EdTech Innovator who transitioned from secondary education at Accra Academy into building real-world tech solutions and teaching robotics and programming.
+
+Journey:
+
+* Completed Accra Academy
+* Developed strong interest in technology and innovation
+* Became a robotics tutor
+* Led the Robotics & Cybersecurity Club as President
+* Built multiple impactful projects
+
+Skills:
+
+* Frontend: HTML, CSS, JavaScript, React
+* Backend: Node.js, Firebase (if applicable)
+* Tools: Git, VS Code, APIs
+* Other: Teaching, Leadership, Communication
+
+Timeline:
+
+* Leadership in Robotics Club
+* Teaching experience
+* Major projects built
+
+---
+
+3. PROJECTS PAGE
+
+Display projects in a responsive grid with filtering.
+
+Each project must include:
+
+* Title
+* Problem solved
+* Solution built
+* Tech stack
+* Impact/result
+* Live demo + GitHub link
+
+Include:
+
+* EasyFarming (Agricultural platform)
+* Smart City Project
+* Hall Management System
+* EdTech-related builds
+
+Projects must be written as case studies.
+
+---
+
+4. EXPERIENCE & ACTIVITIES PAGE
+
+Show all real-world involvement.
+
+Include:
+
+* Tech programs participated in
+* Workshops attended
+* Bootcamps
+* Volunteer activities
+* Teaching/tutoring roles
+* Leadership roles
+
+Each entry must include:
+
+* Title
+* Organization/Event
+* Role
+* Responsibilities
+* Skills gained
+* Impact
+
+Display as timeline or cards.
+
+---
+
+5. COMPETITIONS & ACHIEVEMENTS PAGE
+
+Include:
+
+* Robotics competitions
+* Tech expos
+* Innovation showcases
+* Hackathons
+
+Each entry:
+
+* Event name
+* Role
+* Project presented
+* Outcome (Winner/Finalist/Participant)
+* Key takeaway
+
+---
+
+6. EDTECH & ROBOTICS PAGE
+
+Showcase teaching experience:
+
+Include:
+
+* Topics taught (AI basics, coding, robotics)
+* Audience (kids, teens)
+
+Teaching approach:
+
+* Hands-on
+* Project-based
+* Practical learning
+
+Include:
+
+* Workshops led
+* Sessions conducted
+* Impact on students
+
+---
+
+7. LEADERSHIP PAGE
+
+Focus on:
+President of Robotics & Cybersecurity Club
+
+Include:
+
+* Responsibilities
+* Initiatives started
+* Projects led
+* Team coordination
+
+Highlight:
+
+* Leadership
+* Communication
+* Execution
+
+---
+
+8. CONTACT PAGE
+
+Contact form:
+
+* Name
+* Email
+* Message
+
+CTA:
+“Have a project, idea, or opportunity? Let’s build something impactful.”
+
+Include:
+
+* Social links
+* Optional WhatsApp button
+
+---
+
+9. FOOTER
+
+* Quick links
+* Social icons
+* Copyright
+
+---
+
+FEATURES:
+
+* Fully responsive
+* Dark/light mode toggle
+* Smooth scrolling
+* Page transitions (Framer Motion)
+* SEO optimization
+* Lazy loading images
+* Performance optimization
+
+---
+
+ADVANCED FEATURES:
+
+* GitHub API auto-fetch
+* Downloadable CV button
+* Animated cursor
+* Loading animation
+* Blog section (cybersecurity + tech insights)
+* Analytics
+
+---
+
+FOLDER STRUCTURE:
+
+/src
+/components
+/pages
+/assets
+/hooks
+/utils
+/data
+
+---
+
+OUTPUT REQUIREMENTS:
+
+* Complete working project
+* Clean, scalable architecture
+* Reusable components
+* Proper TypeScript usage
+* Production-ready UI/UX
+
+---
+
+STRICT RULES:
+
+* Do not skip setup steps
+* Do not generate partial code
+* Build step-by-step
+* Maintain high design quality
+* Ensure responsiveness and performance
+
+END.
