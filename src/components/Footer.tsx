@@ -14,7 +14,7 @@ const footerLinks = [
 const socialLinks = [
   { href: 'https://github.com/august-web', icon: FaGithub, label: 'GitHub' },
   { href: 'https://linkedin.com/in/august-web', icon: FaLinkedin, label: 'LinkedIn' },
-  { href: 'mailto:austinokchima@gmail.com', icon: FaEnvelope, label: 'Email' },
+  { href: 'mailto:augustinechima17@gmail.com', icon: FaEnvelope, label: 'Email' },
 ]
 
 export default function Footer() {
@@ -71,9 +71,6 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 pt-8 border-t border-accent/10 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-text-secondary text-sm">
-            © {currentYear} Augustine Okechukwu Chima. All rights reserved.
-          </p>
           <p className="text-text-secondary text-sm">
             © {currentYear} Augustine Okechukwu Chima. All rights reserved.
           </p>
