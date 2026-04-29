@@ -1,73 +1,70 @@
-# React + TypeScript + Vite
+# Augustine Chima - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🎯 Personal portfolio website showcasing my work as a Full Stack Developer, EdTech Innovator, and Robotics Tutor.
 
-Currently, two official plugins are available:
+## 🛠️ Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend**: React 19 + TypeScript
+- **Styling**: Tailwind CSS v4
+- **Animations**: Framer Motion
+- **Build Tool**: Vite
+- **Email**: EmailJS (contact form)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🖥️ Modern React + TypeScript + Vite + Tailwind
+- 🎨 Sleek dark theme with gradient backgrounds
+- 📄 AI Resume Builder - auto-generates PDF from profile data
+- 📱 Fully responsive design
+- ⚡ Smooth page transitions with Framer Motion
 
-## Expanding the ESLint configuration
+## 📄 Pages
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| Page | Description |
+|-----|-------------|
+| Home | Hero section with stats & featured projects |
+| About | Professional story, skills & timeline |
+| Services | What I offer (web dev, EdTech, robotics) |
+| Projects | Filterable portfolio with case studies |
+| Experience | Timeline of my journey |
+| Achievements | Awards & competitions |
+| Contact | Form & social links |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🚀 Live Projects
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- [DevQuoteX](https://dev-quote-x.vercel.app/) - Web quote generator
+- [TechCrew Ghana](https://techcrew-five.vercel.app/) - Dell tech program
+- [Chambey](https://chambeyorg.vercel.app/) - NGO website
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🏆 Achievements
+
+- EdTech StudentPreneur Award 2026 - Winner
+- Harvard HSIL Hackathon Participant
+- Multiple robotics competition participations
+
+## 📧 Contact
+
+- Email: augustinechima17@gmail.com
+- GitHub: github.com/august-web
+- LinkedIn: linkedin.com/in/august-web
+
+## 🚦 Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📝 Resume
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Click "Resume" button on homepage to generate and download PDF resume.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+Built with ❤️ using React
