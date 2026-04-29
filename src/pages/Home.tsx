@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import TypingEffect from '../components/TypingEffect'
 import { projects } from '../data/data'
 import { FaGithub, FaEnvelope, FaDownload } from 'react-icons/fa'
-import profileImg from '/me.jpg'
+import profileImg from '../assets/me.jpg'
 
 const container = {
   hidden: { opacity: 0 },
